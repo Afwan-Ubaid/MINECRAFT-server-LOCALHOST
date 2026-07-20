@@ -1,0 +1,20 @@
+# Java JDK Installation
+jdk-25/
+jdk*/
+
+# Server / Fabric Runtime Caches & Libraries
+.fabric/
+libraries/
+versions/
+.mixin.out/
+
+# Server Logs & Locks
+logs/
+crash-reports/
+*.log
+session.lock
+*.log.gz
+
+# OS generated files
+.DS_Store
+Thumbs.db
